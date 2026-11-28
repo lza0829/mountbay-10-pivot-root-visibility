@@ -1,6 +1,4 @@
 # -*- coding: utf-8 -*-
-"""空桩：做题侧实现本刀口逻辑。"""
-
-
-def 未实现(*_a, **_k):
-    raise NotImplementedError("空桩待做题实现")
+"""tip_10 pivot_root visibility — 实现见中文同名模块 根转移可见性。"""
+from app.modules.根转移可见性 import *  # noqa: F401,F403
+from app.modules.根转移可见性 import 核证, 解释, 转移  # noqa: F401

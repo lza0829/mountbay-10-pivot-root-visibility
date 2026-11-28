@@ -129,6 +129,15 @@ button.主钮 {
   border-color: #c9a63f;
 }
 button:disabled { opacity: 0.5; cursor: not-allowed; }
+select, input[type="text"], input:not([type]) {
+  font: inherit;
+  color: var(--ink);
+  background: #101b1e;
+  border: 1px solid #355048;
+  border-radius: 9px;
+  padding: 0.5rem 0.7rem;
+}
+label { display: inline-flex; align-items: center; gap: 0.35rem; }
 .path {
   font-family: var(--mono);
   color: var(--foam);
